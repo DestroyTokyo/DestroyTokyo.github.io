@@ -57,7 +57,9 @@ dependencies {
 
 <p align="center">
     <a href="#">
-        <img src="https://img.shields.io/website?url=https%3A%2F%2Ftokyo.citory.net&label=repo%20status"></a>
+        <img src="https://img.shields.io/website?url=https%3A%2F%2Ftokyo.citory.net&label=repo%20status&style=flat-square"></a>
+    <a href="#">
+        <img src="https://img.shields.io/github/v/release/DestroyTokyo/Tokyo?label=last%20tokyo%20version&style=flat-square&color=000000"></a>
 	<br> <!--	Line	-->
     <a href="#">
         <img src="https://img.shields.io/github/last-commit/DestroyTokyo/DestroyTokyo.github.io?display_timestamp=committer&style=flat-square&color=000000"></a>
