@@ -1,4 +1,8 @@
 {
+  "delta/cion/luckperms/luckperms-minestom": [
+    "5.5-SNAPSHOT",
+    "0.0.0"
+  ],
   "delta/cion/tokyo/tokyo": [
     "2.2.0-predemo",
     "2.3.0-predemo"
